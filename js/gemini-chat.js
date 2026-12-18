@@ -62,7 +62,7 @@ async function sendToBackend(userMessage) {
         } else if (error.message?.includes('Příliš mnoho požadavků') || error.message?.includes('429')) {
             fallback = '⚠️ AI služba je momentálně přetížená. Zkuste to prosím za chvíli nebo kontaktujte přímo: 📞 777 100 478';
         } else {
-            fallback = error.message || '⚠️ Omlouváme se, došlo k chybě. Prosím kontaktujte nás přímo: 📞 777 100 478 nebo ✉️ lakyjanovsky@seznam.cz';
+            fallback = error.message || '⚠️ Omlouváme se, došlo k chybě. Prosím kontaktujte nás přímo: 📞 777 100 478 nebo ✉️ janovskyautoelektrika@gmail.com';
         }
 
         return {

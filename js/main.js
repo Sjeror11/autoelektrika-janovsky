@@ -170,7 +170,7 @@ contactForm?.addEventListener('submit', event => {
         `Zpráva:\n${message.value}`
     );
 
-    const mailtoLink = `mailto:lakyjanovsky@seznam.cz?subject=${subject}&body=${body}`;
+    const mailtoLink = `mailto:janovskyautoelektrika@gmail.com?subject=${subject}&body=${body}`;
     window.location.href = mailtoLink;
 
     setTimeout(() => {

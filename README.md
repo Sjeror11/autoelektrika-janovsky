@@ -95,6 +95,6 @@ objevil v historii repozitáře, se nesmí znovu použít.
 
 - Lukáš Janovský
 - Telefon: [777 100 478](tel:+420777100478)
-- E-mail: [lakyjanovsky@seznam.cz](mailto:lakyjanovsky@seznam.cz)
+- E-mail: [janovskyautoelektrika@gmail.com](mailto:janovskyautoelektrika@gmail.com)
 
 © Autoelektrika Janovský. Všechna práva vyhrazena.
