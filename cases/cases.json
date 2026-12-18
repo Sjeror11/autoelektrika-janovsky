@@ -9,6 +9,41 @@
   ],
   "cases": [
     {
+      "id": "peugeot-expert-bsm-svetla-bez-klicku-nestartuje",
+      "make": "Peugeot",
+      "model": "Expert",
+      "systems": [
+        "BSM / PSF1",
+        "ovládání startéru",
+        "osvětlení"
+      ],
+      "symptoms": [
+        "potkávací světla svítí po vypnutí zapalování",
+        "startér při povelu START nereaguje",
+        "brzdová světla svítí i za běhu motoru"
+      ],
+      "keywords": [
+        "Peugeot Expert",
+        "BSM",
+        "BSM-R03",
+        "PSF1",
+        "9675878080",
+        "nestartuje",
+        "startér nereaguje",
+        "svorka 50",
+        "světla svítí bez klíčku",
+        "potkávací světla",
+        "relé",
+        "9B7",
+        "5FF",
+        "odlehčení při startu"
+      ],
+      "cause": "Při diagnostice bylo zjištěno, že relé uvnitř motorové skříně BSM zůstávalo sepnuté. Samostatnou zkouškou bylo ověřeno, že startér motor roztočí a motor nastartuje; závada se projevovala v běžném ovládání startu.",
+      "repair": "Konečný výsledek po opravě BSM není zatím doložen. Kontrola zahrne opakovaný start klíčkem a chování světel po vypnutí zapalování.",
+      "status": "ROZPRACOVÁNO",
+      "url": "/cases/peugeot-expert-bsm-svetla-bez-klicku-nestartuje.html"
+    },
+    {
       "id": "volvo-xc70-vybijeni-baterie-sirena-alarmu",
       "make": "Volvo",
       "model": "XC70",

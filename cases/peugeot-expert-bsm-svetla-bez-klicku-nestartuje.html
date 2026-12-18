@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Peugeot Expert: světla svítila bez klíčku a startér nereagoval | Autoelektrika Janovský</title>
+  <meta name="description" content="Peugeot Expert a BSM-R03: potkávací světla se po vypnutí motoru sama rozsvítila, startér na klíček nereagoval. Co ukázal test ovládání startu.">
+  <link rel="canonical" href="https://autoelektrika-janovsky.cz/cases/peugeot-expert-bsm-svetla-bez-klicku-nestartuje.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Peugeot Expert: světla svítila bez klíčku a startér nereagoval">
+  <meta property="og:description" content="Peugeot Expert a BSM-R03: potkávací světla se po vypnutí motoru sama rozsvítila, startér na klíček nereagoval. Co ukázal test ovládání startu.">
+  <meta property="og:url" content="https://autoelektrika-janovsky.cz/cases/peugeot-expert-bsm-svetla-bez-klicku-nestartuje.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Peugeot Expert: světla svítila bez klíčku a startér nereagoval","description":"Peugeot Expert a BSM-R03: potkávací světla se po vypnutí motoru sama rozsvítila, startér na klíček nereagoval. Co ukázal test ovládání startu.","author":{"@type":"Organization","name":"Autoelektrika Janovský"},"mainEntityOfPage":"https://autoelektrika-janovsky.cz/cases/peugeot-expert-bsm-svetla-bez-klicku-nestartuje.html"}</script>
+  <style>
+    .case{max-width:880px;margin:0 auto;padding:clamp(28px,5vw,54px) 20px 72px;line-height:1.7}
+    .case h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.22;margin:.65rem 0 1rem}
+    .case h2{font-size:clamp(1.2rem,2.6vw,1.6rem);margin:1.7rem 0 .45rem}
+    .case p,.case li{max-width:75ch}.case a{color:var(--primary,#75bcff)}
+    .status{display:inline-block;padding:4px 11px;border:1px solid #e7ad51;border-radius:20px;font-size:.87rem}
+    .result{border-left:4px solid #6ad7a7;padding:.45rem 0 .45rem 1rem}
+    .check{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin:1.25rem 0;padding:0;list-style:none}
+    .check li{padding:14px;border:1px solid var(--card-border,#495764);border-radius:12px;background:var(--bg-muted,#18212a)}
+    .check strong{display:block}
+  </style>
+</head>
+<body>
+  <main class="case">
+    <p><a href="./">← Všechny případy z dílny</a></p>
+    <p>Peugeot · BSM-R03 · startovací okruh a osvětlení</p>
+    <span class="status">Rozpracováno – závěrečný test po opravě nedoložen</span>
+    <h1>Peugeot Expert: světla svítila bez klíčku a startér nereagoval</h1>
+    <p>Po vypnutí motoru se samy rozsvítily potkávací světlomety a zůstaly svítit. Při dalším pokusu o start bylo slyšet cvaknutí relé, ale startér se neroztočil. Brzdová světla přitom zůstávala svítit i za běhu motoru.</p>
+
+    <h2>Rozhodující zkouška: funguje samotný startér?</h2>
+    <ul class="check">
+      <li><strong>Start klíčkem</strong> Cvaknutí relé, startér se neroztočil.</li>
+      <li><strong>Samostatná zkouška startovacího obvodu</strong> Startér motor roztočil a motor nastartoval.</li>
+    </ul>
+    <p class="result">V okamžiku závady startér fungoval. Hledali jsme proto v jeho běžném ovládání. Samotné cvaknutí není důkaz, že relé opravdu přivedlo napětí na svorku 50.</p>
+
+    <h2>Nález v motorové pojistkové skříni</h2>
+    <p>Jednotka pod kapotou byla <strong>BSM-R03 (PSF1), číslo 9675878080</strong>. Nejde o kabinovou jednotku BSI. U tohoto vozu zůstávalo relé uvnitř BSM sepnuté i ve stavu, kdy se měla napájená větev odpojit.</p>
+    <p>Při startu slouží odlehčení k dočasnému odpojení vybraných spotřebičů. Tím se sníží souběžný odběr a omezí pokles napětí v palubní síti. V tomto případě se zátěž neodpojila a zároveň nefungoval běžný povel startéru. Bez potvrzeného schématu a měření nelze tvrdit, že start samotný zablokoval právě pokles napětí.</p>
+
+    <h2>Co zbývá ověřit po opravě</h2>
+    <p>Výsledek po opravě BSM zatím nemáme doložený. Závěrečná kontrola má zahrnout opakovaný start klíčkem, vypnutí potkávacích světel po vypnutí zapalování a správnou reakci brzdových světel na pedál.</p>
+  </main>
+</body>
+</html>
