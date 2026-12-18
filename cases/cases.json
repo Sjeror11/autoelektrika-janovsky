@@ -1,6 +1,6 @@
 {
   "project": "Autoelektrika Janovský – databáze oprav",
-  "updated": "2026-11-10",
+  "updated": "2026-12-18",
   "statuses": [
     "VYŘEŠENO",
     "ROZPRACOVÁNO",
@@ -8,6 +8,37 @@
     "UKONČENO – EKONOMICKY NEOPRAVENO"
   ],
   "cases": [
+    {
+      "id": "volvo-xc70-vybijeni-baterie-sirena-alarmu",
+      "make": "Volvo",
+      "model": "XC70",
+      "systems": [
+        "alarm",
+        "siréna alarmu",
+        "12V elektroinstalace"
+      ],
+      "symptoms": [
+        "baterie nevydrží po odstavení",
+        "odběr 100 mA po uspání"
+      ],
+      "keywords": [
+        "Volvo XC70",
+        "vybíjení baterie",
+        "klidový odběr",
+        "parazitní odběr",
+        "siréna alarmu",
+        "záložní akumulátor",
+        "uspání vozidla",
+        "100 mA",
+        "20 mA",
+        "80 mA",
+        "odběr proudu"
+      ],
+      "cause": "Zvýšený klidový odběr byl potvrzen v okruhu sirény alarmu. Po odpojení klesl ze 100 na 20 mA. Závada konkrétní vnitřní součástky sirény nebyla potvrzena.",
+      "repair": "Odběr ověřen s připojenou a odpojenou sirénou. Výměna a závěrečné měření po opravě nejsou doložené.",
+      "status": "ROZPRACOVÁNO",
+      "url": "/cases/volvo-xc70-vybijeni-baterie-sirena-alarmu.html"
+    },
     {
       "id": "ford-mondeo-mk4-2007-parkovaci-senzory-zkrat-kabelaze",
       "make": "Ford",
